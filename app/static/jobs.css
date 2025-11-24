@@ -1,0 +1,373 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+body{
+    overflow-x: hidden;
+}
+nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 20px;
+    padding: 10px;
+    border-bottom: 2px solid darkblue;
+    background-color: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+nav h1{
+    font-size: 40px;
+    color: darkblue;
+}
+ul li{
+    display: inline;
+    padding-right: 30px;
+}
+a{
+    color: black;
+    font-size: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: .3s all ease;
+}
+a:hover{
+    color: #5CAEFF;
+}
+.page{
+    color: #5CAEFF;
+    text-decoration: underline;
+    text-underline-offset: 5px;
+}
+.fa-user{
+    font-size: 25px;
+}
+.job h2{
+    text-align: center;
+    margin-top: 20px;
+    font-size: 40px;
+}
+span{
+    color: #5CAEFF;
+}
+.srh{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+}
+select,input{
+    width: 250px;
+    height: 40px;
+    border: 1px solid gray;
+    padding: 10px;
+}
+select:focus,input:focus{
+    border: none;
+    outline: none;
+    border: 1px solid gray;
+}
+.btn{
+    width: 120px;
+    height: 40px;
+    background-color: transparent;
+    border: 1px solid #5CAEFF;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s all ease;
+}
+.hamburg-menu{
+    display: none;
+}
+.btn:hover{
+    background-color: #5CAEFF;
+    color: white;
+}
+.recent{
+    position: relative;
+    top: 30px;
+    left: 50px;
+}
+.recent h2{
+    font-size: 30px;
+}
+.open{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 100px;
+    margin-top: 40px;
+}
+.op1{
+    width: 90%;
+    border-bottom: 1px solid gray;
+    display: flex;
+    padding-bottom: 10px;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.op1 span{
+    width: 2px;
+    height: 50px;
+    background-color: gray;
+}
+.role p,.top p{
+    font-size: 12px;
+    margin-top: 10px;
+}
+footer{
+    width: 100%;
+    height: 300px;
+    background-color: #5CAEFF;
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+footer ul li{
+    display: block;
+    padding-top: 20px;
+    color: white;
+    font-size: 18px;
+}
+footer ul li:hover{
+    text-decoration: underline;
+    text-underline-offset: 5px;
+}
+footer span{
+    width: 5px;
+    height: 250px;
+    background-color: white;
+    border-radius: 20px;
+}
+.fc h1{
+    color: white;
+}
+.fc p{
+    width: 400px;
+    text-align: justify;
+    letter-spacing: 1px;
+    margin-top: 10px;
+}
+.lp{
+    margin-top: 10px;
+    font-weight: bold;
+    color: white;
+}
+.hamburg-menu .menu-items{
+    display: none;
+    position: absolute;
+    right: 40px;
+    top: 75px;
+    width: 180px;
+    background-color: white;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    border-radius: 10px;
+}
+.menu-items ul li {  
+    width: 100%;           
+    margin-top: 10px;
+}
+.fa-user{
+    margin-top: 10px;
+}
+.menu-items a{
+    font-size: 18px;
+}
+
+@media screen and (max-width:600px) {
+    nav{
+        display: flex;
+        justify-content: space-around;
+    }
+    nav h1{
+        font-size: 30px;
+    }
+    nav ul{
+        display: none;
+    }
+    ul li{
+        display: block;
+        padding-top: 10px;
+    }
+    span{
+        display: none;
+    }
+    .hamburg-menu{
+        display: block;
+    }
+    .hamburg-menu .menu-items.show{
+        display: block;
+    }
+    .menu-items ul {
+        width: 100%;
+        display: block;
+    }
+    .menu-items ul li {
+        display: block;
+        width: 100%;
+        margin: 10px 0;
+    }
+    .job h2{
+        font-size: 23px;
+    }
+    .srh{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+    select,input{
+        width: 90%;
+        height: 40px;
+    }
+    .btn{
+        margin-top: 20px;
+    }
+    .recent h2{
+        font-size: 20px;
+        text-align: center;
+        position: relative;
+        left: -40px;
+    }
+    .op1{
+        width: 90%;
+        position: relative;
+        left: -50px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+    }
+    .top h3,.role h4{
+        font-size: 13px;
+    }
+    .top p,.role p{
+        font-size: 10px;
+    }
+    .op1 button{
+        width: 100px;
+        height: 30px;
+        position: relative;
+        top: -10px;
+        font-size: 12px;
+    }
+    footer{
+        width: 100%;
+        height: 500px;
+        display: flex;
+        flex-direction: column;
+    }
+    footer ul li{
+        display: block;
+        font-size: 15px;
+    }
+    footer h3{
+        margin-top: 20px;
+    }
+    footer span{
+        transform: rotate(90deg);
+    }
+    .fc h1{
+        text-align: center;
+        font-size: 24px;
+    }
+    .fc p{
+        width: 300px;
+    }
+    .lc p{
+        font-size: 12px;
+        margin-bottom: 20px;
+    }
+
+}
+@media screen and (min-width:601px) and (max-width:900px) {
+    nav{
+        display: flex;
+        justify-content: space-around;
+    }
+    nav h1{
+        font-size: 30px;
+    }
+    .hamburg-menu{
+        display: none;
+    }
+    .job h2{
+        font-size: 23px;
+    }
+    .srh{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+    select,input{
+        width: 90%;
+        height: 40px;
+    }
+    .btn{
+        margin-top: 20px;
+    }
+    .recent h2{
+        font-size: 30px;
+        text-align: center;
+        position: relative;
+        left: -40px;
+    }
+    .op1{
+        width: 90%;
+        position: relative;
+        left: -50px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+    }
+    .top h3,.role h4{
+        font-size: 16px;
+    }
+    .top p,.role p{
+        font-size: 13px;
+    }
+    .op1 button{
+        width: 100px;
+        height: 30px;
+        position: relative;
+        top: -10px;
+        font-size: 12px;
+    }
+    footer{
+        width: 100%;
+        height: 500px;
+        display: flex;
+        flex-direction: column;
+    }
+    footer ul li{
+        font-size: 15px;
+    }
+    footer h3{
+        margin-top: 20px;
+    }
+    footer span{
+        transform: rotate(90deg);
+    }
+    .fc h1{
+        text-align: center;
+        font-size: 24px;
+    }
+    .fc p{
+        width: 500px;
+    }
+    .lc p{
+        font-size: 16px;
+        margin-bottom: 20px;
+    }
+
+}
+

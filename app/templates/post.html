@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+    {% load static %}
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post Jobs</title>
+    <link rel="stylesheet" href="{% static 'post.css' %}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <nav>
+        <h1>SkillSync</h1>
+        <ul>
+            <a href="{% url 'home' %}"><li>Home</li></a>
+            <a href="{% url 'job' %}"><li>Find Jobs</li></a>
+            <a href="{% url 'post' %}" class="page"><li>Post Jobs</li></a>
+            <a href="{% url 'course' %}"><li>Courses</li></a>
+            <a href="{% url 'login' %}"><i class="fa-solid fa-user"></i></a>
+        </ul>
+
+        <div class="hamburg-menu">
+            <i class="fa-solid fa-bars"></i>
+            <div class="menu-items">
+            <ul>
+            <a href="{% url 'home' %}"><li>Home</li></a>
+            <a href="{% url 'job' %}"><li>Find Jobs</li></a>
+            <a href="{% url 'post' %}" class="page"><li>Post Jobs</li></a>
+            <a href="{% url 'course' %}"><li>Courses</li></a>
+            <a href="{% url 'login' %}"><i class="fa-solid fa-user"></i></a>
+            </ul>
+            </div>
+        </div>
+    </nav>
+    <h1>Got a <span>role to fill?</span></h1>
+    <h2>Share your job details here and<br>reach thousands of qualified candidates ready to make an impact.</h2>
+    <div class="rec">
+        <div class="p1">
+            <form action="{% url 'job_post' %}" method="POST">
+                {% csrf_token %}
+                <label for="org">Organization Name</label>
+                <input type="text" name="name" id="org"><br>
+                <label for="role">Role</label>
+                <input type="text" id="role" name="role"><br>
+                <label for="des">Job Description</label>
+                <textarea name="desc" id="des"></textarea><br>
+                <label for="loc">Location</label>
+                <select name="location" id="loc">
+                    <option value="select">Select</option>
+                    <option value="Andhra Pradesh">Andhra Pradesh</option>
+                    <option value="Arunachal Pradesh">Arunachal Pradesh</option>
+                    <option value="Assam">Assam</option>
+                    <option value="Bihar">Bihar</option>
+                    <option value="Chhattisgarh">Chhattisgarh</option>
+                    <option value="Goa">Goa</option>
+                    <option value="Gujarat">Gujarat</option>
+                    <option value="Haryana">Haryana</option>
+                    <option value="Himachal Pradesh">Himachal Pradesh</option>
+                    <option value="Jharkhand">Jharkhand</option>
+                    <option value="Karnataka">Karnataka</option>
+                    <option value="Kerala">Kerala</option>
+                    <option value="Madhya Pradesh">Madhya Pradesh</option>
+                    <option value="Maharashtra">Maharashtra</option>
+                    <option value="Manipur">Manipur</option>
+                    <option value="Meghalaya">Meghalaya</option>
+                    <option value="Mizoram">Mizoram</option>
+                    <option value="Nagaland">Nagaland</option>
+                    <option value="Odisha">Odisha</option>
+                    <option value="Punjab">Punjab</option>
+                    <option value="Rajasthan">Rajasthan</option>
+                    <option value="Sikkim">Sikkim</option>
+                    <option value="Tamil Nadu">Tamil Nadu</option>
+                    <option value="Telangana">Telangana</option>
+                    <option value="Tripura">Tripura</option>
+                    <option value="Uttar Pradesh">Uttar Pradesh</option>
+                    <option value="Uttarakhand">Uttarakhand</option>
+                    <option value="West Bengal">West Bengal</option>
+
+                </select><br>
+                <label for="type">Job Type</label>
+                <select name="jobtype" id="type">
+                    <option value="job">Job</option>
+                    <option value="intern">Internship</option>
+                </select><br>
+                <label for="exp">Work Experience(in years)</label>
+                <input type="number" name="exp" id="exp"><br>
+                <label for="quali">Qualification</label>
+                <textarea name="quali" id="quali"></textarea><br>
+                <label for="skill">Required Skills</label>
+                <textarea name="skill" id="skill"></textarea><br>
+                <label for="vac">Number of Vacancies</label>
+                <input type="number" name="vacancy" id="vac"><br>
+                <label for="dead">Application Deadline</label>
+                <input type="date" name="deadline" id="dead"><br>
+                <label for="salary">Salary(in LPA)</label>
+                <input type="text" id="salary" name="salary"><br>
+                <label for="cont">Contact Email</label>
+                <input type="email" name="email" id="cont">
+                <input type="submit" value="Post Job" class="btn">
+            </form>
+        </div>
+        <div class="p2">
+            <h1>SkillSync</h1>
+            <h2>Hire Smarter, Grow Faster</h2>
+            <h3>Post Jobs. Find Talent. Build Success</h3>
+            <img src="../static/Assets/agr-bg.png" alt="">
+        </div>
+    </div>
+
+
+    <footer>
+        <ul>
+            <h3>Links</h3>
+            <a href="{% url 'home' %}"><li>Home</li></a>
+            <a href="{% url 'job' %}"><li>Find Jobs</li></a>
+            <a href="{% url 'post' %}"><li>Post Jobs</li></a>
+            <a href="{% url 'course' %}"><li>Courses</li></a>
+        </ul>
+        <span></span>
+        <div class="fc">
+            <h1>SkillSync</h1>
+            <p>SkillSync is your all-in-one platform to learn, grow, and connect with top employers. We empower learners with industry-relevant courses, hands-on projects, and personalized job opportunities—bridging the gap between skills and careers.</p>
+        </div>
+        <span></span>
+        <div class="lc">
+            <p>© 2025 SkillSync. All Rights Reserved.</p>
+            <p class="lp">Your journey from learning to earning starts here.</p>
+        </div>
+    </footer>
+
+    <script>
+        const menuIcon = document.querySelector('.hamburg-menu i');
+        const menuItems = document.querySelector('.menu-items');
+    
+        menuIcon.addEventListener('click', () => {
+            menuItems.classList.toggle('show');
+        });
+    </script>
+</body>
+</html>

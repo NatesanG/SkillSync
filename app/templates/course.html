@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+    {% load static %}
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses</title>
+    <link rel="stylesheet" href="{% static 'course.css' %}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <nav>
+        <h1>SkillSync</h1>
+        <ul>
+            <a href="{% url 'home' %}" ><li>Home</li></a>
+            <a href="{% url 'job' %}"><li>Find Jobs</li></a>
+            <a href="{% url 'post' %}"><li>Post Jobs</li></a>
+            <a href="{% url 'course' %}" class="page"><li>Courses</li></a>
+            <a href="{% url 'login' %}"><i class="fa-solid fa-user"></i></a>
+        </ul>
+        <div class="hamburg-menu">
+            <i class="fa-solid fa-bars"></i>
+            <div class="menu-items">
+            <ul>
+            <a href="{% url 'home' %}"><li>Home</li></a>
+            <a href="{% url 'job' %}"><li>Find Jobs</li></a>
+            <a href="{% url 'post' %}"><li>Post Jobs</li></a>
+            <a href="{% url 'course' %}" class="page"><li>Courses</li></a>
+            <a href="{% url 'login' %}"><i class="fa-solid fa-user"></i></a>
+            </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="course">
+        <div class="why">
+            <h2>Why learn with <span>SkillSync</span>?</h2>
+            <div class="w1">
+                <img src="../static/Assets/w1.jpg" alt="">
+                <p>Learn from certified instructors</p>
+            </div>
+            <div class="w1">
+                <p>Get real-world project experience</p>
+                <img src="../static/Assets/w2.jpg" alt="">
+            </div>
+            <div class="w1">
+                <img src="../static/Assets/w3.jpg" alt="">
+                <p>Earn sharable certificates</p>
+            </div>
+            <div class="w1">
+                <p>Connect directly to job opportunities</p>
+                <img src="../static/Assets/w4.jpg" alt="">
+            </div>
+        </div>
+        <h2>Explore our <span>Courses</span></h2>
+        <h4>Information Technology</h4>
+        <div class="it">
+            <div class="it1">
+                <img src="../static/Assets/web.jpg" alt="">
+                <h3>Python Full Stack</h3>
+                <p>Learn Python, Django, HTML, CSS, and React to build powerful full-stack web applications from front to back.
+                </p>
+                <div class="details" style="margin-top: -20px;">
+                    <p><i class="fa-solid fa-clock"></i>12 Weeks</p>
+                    <p><i class="fa-solid fa-signal"></i>Beginner to Advanced</p>
+                    <p><i class="fa-solid fa-user"></i>Instructor: Magadhi</p>
+                    <h4>₹499</h4>
+                    <a href=""><button class="btn">Enroll Now</button></a>
+                </div>
+            </div>
+            <div class="it1">
+                <img src="../static/Assets/ds.jpg" alt="">
+                <h3>Data Science</h3>
+                <p>Master Python, SQL, and Machine Learning to uncover insights and make smart data-driven decisions.”
+                </p>
+                <div class="details">
+                    <p><i class="fa-solid fa-clock"></i>6 Weeks</p>
+                    <p><i class="fa-solid fa-signal"></i>Beginner to Advanced</p>
+                    <p><i class="fa-solid fa-user"></i>Instructor: Kiruthick Raj</p>
+                    <h4>₹999</h4>
+                    <a href=""><button class="btn">Enroll Now</button></a>
+                </div>
+            </div>
+            <div class="it1">
+                <img src="../static/Assets/uiux.jpg" alt="">
+                <h3>UI/UX Design</h3>
+                <p>Learn to craft visually stunning, user-friendly digital experiences with Figma and design principles.</p>
+                <div class="details">
+                    <p><i class="fa-solid fa-clock"></i>8 Weeks</p>
+                    <p><i class="fa-solid fa-signal"></i>Beginner to Advanced</p>
+                    <p><i class="fa-solid fa-user"></i>Instructor: Mohana Priya J</p>
+                    <h4>₹399</h4>
+                    <a href=""><button class="btn">Enroll Now</button></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <ul>
+            <h3>Links</h3>
+            <a href="{% url 'home' %}"><li>Home</li></a>
+            <a href="{% url 'job' %}"><li>Find Jobs</li></a>
+            <a href="{% url 'post' %}"><li>Post Jobs</li></a>
+            <a href="{% url 'course' %}"><li>Courses</li></a>
+        </ul>
+        <span></span>
+        <div class="fc">
+            <h1>SkillSync</h1>
+            <p>SkillSync is your all-in-one platform to learn, grow, and connect with top employers. We empower learners with industry-relevant courses, hands-on projects, and personalized job opportunities—bridging the gap between skills and careers.</p>
+        </div>
+        <span></span>
+        <div class="lc">
+            <p>© 2025 SkillSync. All Rights Reserved.</p>
+            <p class="lp">Your journey from learning to earning starts here.</p>
+        </div>
+    </footer>
+
+    <script>
+        const menuIcon = document.querySelector('.hamburg-menu i');
+        const menuItems = document.querySelector('.menu-items');
+    
+        menuIcon.addEventListener('click', () => {
+            menuItems.classList.toggle('show');
+        });
+    </script>
+</body>
+</html>

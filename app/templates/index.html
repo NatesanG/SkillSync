@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+{% load static %}
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <nav>
+        <h1>SkillSync</h1>
+        <ul>
+            <a href="{% url 'home' %}" class="page"><li>Home</li></a>
+            <a href="{% url 'job' %}"><li>Find Jobs</li></a>
+            <a href="{% url 'post' %}"><li>Post Jobs</li></a>
+            <a href="{% url 'course' %}"><li>Courses</li></a>
+            <a href="{% url 'login' %}"><i class="fa-solid fa-user"></i></a>
+        </ul>
+        <div class="hamburg-menu">
+            <i class="fa-solid fa-bars"></i>
+            <div class="menu-items">
+            <ul>
+            <a href="{% url 'home' %}" class="page"><li>Home</li></a>
+            <a href="{% url 'job' %}"><li>Find Jobs</li></a>
+            <a href="{% url 'post' %}"><li>Post Jobs</li></a>
+            <a href="{% url 'course' %}"><li>Courses</li></a>
+            <a href="{% url 'login' %}"><i class="fa-solid fa-user"></i></a>
+            </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="cont">
+        <div class="content">
+            <h1>SkillSync</h1>
+            <p>Learn,Grow,Get Hired</p>
+            <a href=""><button class="btn">Find Jobs</button></a>
+        </div>
+        <div class="main"></div>
+    </div>
+    <h2>Our Top Recruiters</h2>
+    <div class="comp">
+        <img src="../static/Assets/hcl.png" alt="">
+        <img src="../static/Assets/tcs.png" alt="">
+        <img src="../static/Assets/cog.png" alt="">
+        <img src="../static/Assets/infosys.png" alt="">
+        <img src="../static/Assets/accenture.png" alt="">
+        <img src="../static/Assets/amazon.png" alt="">
+        <img src="../static/Assets/intel.png" alt="">
+        <img src="../static/Assets/amd.png" alt="">
+        <img src="../static/Assets/nvidia.png" alt="">
+    
+        <img src="../static/Assets/hcl.png" alt="">
+        <img src="../static/Assets/tcs.png" alt="">
+        <img src="../static/Assets/cog.png" alt="">
+        <img src="../static/Assets/infosys.png" alt="">
+        <img src="../static/Assets/accenture.png" alt="">
+        <img src="../static/Assets/amazon.png" alt="">
+        <img src="../static/Assets/intel.png" alt="">
+        <img src="../static/Assets/amd.png" alt="">
+        <img src="../static/Assets/nvidia.png" alt="">
+    </div>
+
+    <div class="do">
+        <h2>Shape your <span>Future</span></h2>
+        <div class="d">
+            <div class="d1">
+                <h1>1</h1>
+                <h2>Master in-demand skills</h2>
+            </div>
+            <div class="d1">
+                <h1>2</h1>
+                <h2>Explore your opportunities</h2>
+            </div>
+            <div class="d1">
+                <h1>3</h1>
+                <h2>Take your career to the next level</h2>
+            </div>
+        </div>
+    </div>
+
+    <div class="why">
+        <h2>Why <span>SkillSync?</span></h2>
+        <p>SkillSync bridges the gap between learning and earning. We connect learners, mentors, and employers on one unified platform—helping you build in-demand skills through curated courses, real-world projects, and certifications that matter. Whether you’re preparing for your first job or aiming for a career upgrade, SkillSync ensures your learning aligns perfectly with industry needs—so you’re not just skilled, you’re job-ready.</p>
+    </div>
+
+    <div class="contact">
+        <h2>For more <span>information</span></h2>
+        <form action="">
+            <input type="text" name="name" placeholder="Enter your name"><br><br>
+            <input type="email" name="email" placeholder="Enter your email"><br><br>
+            <textarea name="" id="" name="query" placeholder="Enter your queries"></textarea><br><br>
+            <input type="submit" class="btn">
+        </form>
+    </div>
+    <footer>
+        <ul>
+            <h3>Links</h3>
+            <a href="{% url 'home' %}"><li>Home</li></a>
+            <a href="{% url 'job' %}"><li>Find Jobs</li></a>
+            <a href="{% url 'post' %}"><li>Post Jobs</li></a>
+            <a href="{% url 'course' %}"><li>Courses</li></a>
+        </ul>
+        <span></span>
+        <div class="fc">
+            <h1>SkillSync</h1>
+            <p>SkillSync is your all-in-one platform to learn, grow, and connect with top employers. We empower learners with industry-relevant courses, hands-on projects, and personalized job opportunities—bridging the gap between skills and careers.</p>
+        </div>
+        <span></span>
+        <div class="lc">
+            <p>© 2025 SkillSync. All Rights Reserved.</p>
+            <p class="lp">Your journey from learning to earning starts here.</p>
+        </div>
+    </footer>
+
+    <script>
+        const menuIcon = document.querySelector('.hamburg-menu i');
+        const menuItems = document.querySelector('.menu-items');
+    
+        menuIcon.addEventListener('click', () => {
+            menuItems.classList.toggle('show');
+        });
+    </script>
+    
+</body>
+</html>

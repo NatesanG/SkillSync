@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+    {% load static %}
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Jobs</title>
+    <link rel="stylesheet" href="{% static 'jobs.css' %}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <nav>
+        <h1>SkillSync</h1>
+        <ul>
+            <a href="{% url 'home' %}"><li>Home</li></a>
+            <a href="{% url 'job' %}" class="page"><li>Find Jobs</li></a>
+            <a href="{% url 'post' %}"><li>Post Jobs</li></a>
+            <a href="{% url 'course' %}"><li>Courses</li></a>
+            <a href="{% url 'login' %}"><i class="fa-solid fa-user"></i></a>
+        </ul>
+
+        <div class="hamburg-menu">
+            <i class="fa-solid fa-bars"></i>
+            <div class="menu-items">
+            <ul>
+            <a href="{% url 'home' %}"><li>Home</li></a>
+            <a href="{% url 'job' %}" class="page"><li>Find Jobs</li></a>
+            <a href="{% url 'post' %}"><li>Post Jobs</li></a>
+            <a href="{% url 'course' %}"><li>Courses</li></a>
+            <a href="{% url 'login' %}"><i class="fa-solid fa-user"></i></a>
+            </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="job">
+        <h2>Apply for your <span>dream job</span></h2>
+        <div class="srh">
+            <select name="" id="" required>
+                <option value="">Select</option>
+                <option value="job">Job</option>
+                <option value="intern">Internship</option>
+            </select>
+            <input type="text" placeholder="Role/Company/Skill">
+            <input type="text" placeholder="Location">
+            <button class="btn">Search</button>
+        </div>
+    </div>
+    <div class="recent">
+        <h2>Recent Postings</h2>
+        <div class="open">
+            {% for job in jobs %}
+            <div class="op1">
+                <div class="top">
+                <h3>{{ job.Organization_Name }}</h3>
+                <p>Location: {{ job.Location }}</p>
+            </div>
+                <span></span>
+                <div class="role">
+                    <h4>{{ job.Role }}</h4>
+                    <p>{{ job.Skills }}</p>
+                </div>
+                <span></span>
+                <button class="btn">Apply</button>
+            </div>
+            {% empty %}
+            <p>No jobs posted yet.</p>
+            {% endfor %}
+        
+        </div>
+    </div>
+    <footer>
+        <ul>
+            <h3>Links</h3>
+            <a href="{% url 'home' %}"><li>Home</li></a>
+            <a href="{% url 'job' %}"><li>Find Jobs</li></a>
+            <a href="{% url 'post' %}"><li>Post Jobs</li></a>
+            <a href="{% url 'course' %}"><li>Courses</li></a>
+        </ul>
+        <span></span>
+        <div class="fc">
+            <h1>SkillSync</h1>
+            <p>SkillSync is your all-in-one platform to learn, grow, and connect with top employers. We empower learners with industry-relevant courses, hands-on projects, and personalized job opportunities—bridging the gap between skills and careers.</p>
+        </div>
+        <span></span>
+        <div class="lc">
+            <p>© 2025 SkillSync. All Rights Reserved.</p>
+            <p class="lp">Your journey from learning to earning starts here.</p>
+        </div>
+    </footer>
+
+    <script>
+        const menuIcon = document.querySelector('.hamburg-menu i');
+        const menuItems = document.querySelector('.menu-items');
+    
+        menuIcon.addEventListener('click', () => {
+            menuItems.classList.toggle('show');
+        });
+    </script>
+</body>
+</html>

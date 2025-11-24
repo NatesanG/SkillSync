@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+    {% load static %}
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="{% static 'login.css' %}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <nav>
+        <h1>SkillSync</h1>
+        <ul>
+            <a href="{% url 'home' %}" ><li>Home</li></a>
+            <a href="{% url 'job' %}"><li>Find Jobs</li></a>
+            <a href="{% url 'post' %}"><li>Post Jobs</li></a>
+            <a href="{% url 'course' %}" class="page"><li>Courses</li></a>
+            <a href="{% url 'login' %}"><i class="fa-solid fa-user"></i></a>
+        </ul>
+        <div class="hamburg-menu">
+            <i class="fa-solid fa-bars"></i>
+            <div class="menu-items">
+            <ul>
+            <a href="{% url 'home' %}"><li>Home</li></a>
+            <a href="{% url 'job' %}"><li>Find Jobs</li></a>
+            <a href="{% url 'post' %}"><li>Post Jobs</li></a>
+            <a href="{% url 'course' %}"><li>Courses</li></a>
+            <a href="{% url 'login' %}" class="page"><i class="fa-solid fa-user"></i></a>
+            </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="log">
+        <div class="tl">
+            <a href="{% url 'login' %}">Job Seeker</a>
+            <span></span>
+            <a href="{% url 'recruit' %}" class="page">Recruiter</a>
+        </div>
+        <form action="" method="POST">
+            {% csrf_token %}
+            <input type="email" name="email" placeholder="Enter your Organization Email"><br>
+            <input type="password" name="pass" placeholder="Enter your Password"><br>
+            <input type="submit" value="Login" class="btn">
+        </form>
+        <p>Don't have an account? <a href="{% url 'rec_acc' %}" class="ac">Create Account</a></p>
+    </div>
+
+
+    <footer>
+        <ul>
+            <h3>Links</h3>
+            <a href="{% url 'home' %}"><li>Home</li></a>
+            <a href="{% url 'job' %}"><li>Find Jobs</li></a>
+            <a href="{% url 'post' %}"><li>Post Jobs</li></a>
+            <a href="{% url 'course' %}"><li>Courses</li></a>
+        </ul>
+        <span></span>
+        <div class="fc">
+            <h1>SkillSync</h1>
+            <p>SkillSync is your all-in-one platform to learn, grow, and connect with top employers. We empower learners with industry-relevant courses, hands-on projects, and personalized job opportunities—bridging the gap between skills and careers.</p>
+        </div>
+        <span></span>
+        <div class="lc">
+            <p>© 2025 SkillSync. All Rights Reserved.</p>
+            <p class="lp">Your journey from learning to earning starts here.</p>
+        </div>
+    </footer>
+
+    <script>
+        const menuIcon = document.querySelector('.hamburg-menu i');
+        const menuItems = document.querySelector('.menu-items');
+    
+        menuIcon.addEventListener('click', () => {
+            menuItems.classList.toggle('show');
+        });
+    </script>
+</body>
+</html>
